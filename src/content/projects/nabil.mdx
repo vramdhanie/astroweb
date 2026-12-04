@@ -1,0 +1,32 @@
+---
+title: "Nabíl — a Bahá’í Knowledge Graph"
+slug: "nabil"
+description: "An interactive knowledge graph of Bahá’í history: people, places, books and events mined from the authoritative texts, every connection cited to its source paragraph"
+abstract: "Travel a force-directed graph of Bahá’í history — 150+ entities, nearly 200 dated events, an era slider from 1817 to today — with every claim cited and deep-linked to the texts."
+githubUrl: "https://github.com/vramdhanie/nabil"
+liveUrl: "https://nabil.vincentramdhanie.com"
+techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Python", "Anthropic API", "Leaflet", "Firebase"]
+highlight: true
+featured: true
+priority: 1
+date: "2026-12-03"
+tags: ["knowledge-graph", "history", "data-visualization", "ai", "nextjs", "static-site"]
+stars: 0
+forks: 0
+language: "TypeScript"
+---
+Nabíl maps the history of the Bahá’í Faith as a living graph. A Python pipeline
+reads sixteen works from the official libraries — God Passes By, The
+Dawn-Breakers, the letters of Shoghi Effendi, messages of the Universal House
+of Justice — and scans them with a diacritic-folded, longest-alias-first
+matcher into fourteen thousand cited mentions across people, places, books and
+institutions. Every snippet deep-links to its exact paragraph at bahai.org.
+
+The front end is a force-directed ego graph you travel by clicking: an era
+slider from 1817 to today dims whatever didn't exist in the chosen year, a
+world Atlas plots every place with its story in a hover card, and each entity
+page carries photographs (Bahá’í Media Bank), maps, timelines and sources.
+An AI pass — Claude with the registry prompt-cached — proposes new entities,
+disambiguates shared names, pins events to their source paragraphs, and mines
+H. M. Balyuzi’s histories for facts, with every proposal reviewed by hand
+before it ships. Named for Nabíl-i-A‘ẓam, the Faith’s chronicler.
