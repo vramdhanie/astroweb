@@ -3,6 +3,7 @@ import Image from 'next/image';
 import NavLink from '@/components/NavLink';
 
 const APPS = [
+  { href: 'https://nabil.vincentramdhanie.com', label: 'Nabíl', icon: '/images/projects/nabil.svg' },
   { href: 'https://words.vincentramdhanie.com', label: 'Word Assist', icon: '/images/projects/word-assist.svg' },
   { href: 'https://boxed.vincentramdhanie.com', label: 'Boxed', icon: '/images/projects/react-boxed.svg' },
   { href: 'https://fire.vincentramdhanie.com', label: 'Fire', icon: '/images/projects/fire.svg' },
