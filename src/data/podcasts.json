@@ -1,22 +1,17 @@
 {
-  "generatedAt": "2026-12-08T01:34:46.027Z",
-  "backup": "PodcastAddict_20261207_172114.backup",
+  "generatedAt": "2026-12-14T20:06:19.009Z",
+  "backup": "PodcastAddict_20261214_120132.backup",
   "summary": {
-    "episodesPlayed": 1650,
-    "hoursListened": 1396.7,
+    "episodesPlayed": 1682,
+    "hoursListened": 1419.3,
     "since": "2024-12-23",
     "activePodcasts": 17,
     "totalPodcasts": 17,
     "thisWeek": {
-      "episodes": 29,
-      "hours": 20.9
+      "episodes": 34,
+      "hours": 23.9
     },
     "weekly": [
-      {
-        "week": "2026-09-21",
-        "episodes": 25,
-        "hours": 16.3
-      },
       {
         "week": "2026-09-28",
         "episodes": 18,
@@ -69,104 +64,62 @@
       },
       {
         "week": "2026-12-07",
-        "episodes": 5,
-        "hours": 5.8
+        "episodes": 35,
+        "hours": 27.4
+      },
+      {
+        "week": "2026-12-14",
+        "episodes": 2,
+        "hours": 1
       }
     ]
   },
   "queue": {
-    "count": 19,
+    "count": 11,
     "upNext": [
       {
-        "episode": "Can stars eat other stars?",
-        "podcast": "Daniel and Jorge Explain the Universe",
-        "durationMin": 53
+        "episode": "Which Chatbot Is the Best Secret Santa? + Updates on Jensen, Math and Meta",
+        "podcast": "Machine Gods",
+        "durationMin": 64
       },
       {
-        "episode": "The Digital Revolution with Arianna Huffington",
-        "podcast": "StarTalk with Neil deGrasse Tyson",
-        "durationMin": 44
+        "episode": "The Naked Week 5. This week's The Naked Week has been replaced by a repeat of Grand Designs",
+        "podcast": "Friday Night Comedy from BBC Radio 4",
+        "durationMin": 31
       },
       {
-        "episode": "12 Days: Coronation of Charlemagne and the collapse of the Soviet Union",
-        "podcast": "The Rest Is History",
-        "durationMin": 39
-      },
-      {
-        "episode": "Breaking Down the James Bond News with the Chill Chums",
-        "podcast": "Conan O’Brien Needs A Friend",
-        "durationMin": 30
-      },
-      {
-        "episode": "\"Pedro Pascal – LIVE at The Hollywood Bowl\"",
-        "podcast": "SmartLess",
-        "durationMin": 45
-      },
-      {
-        "episode": "Huang's Senate grilling, AI security fears, Fort Hood shooter (Updated)",
+        "episode": "Senate votes to avert shutdown, Serbia explosion and Alice Huang",
         "podcast": "Reuters World News",
         "durationMin": 13
       },
       {
-        "episode": "You will die. Your online presence won’t",
-        "podcast": "Science Quickly",
-        "durationMin": 23
+        "episode": "Episode 625 - Kevin Roose",
+        "podcast": "Probably Science",
+        "durationMin": 58
       },
       {
-        "episode": "Senators rebuke Huang, AI encryption warning and Catholic Church criticism",
+        "episode": "Serbia blasts, Louisiana Republicans and AI mathematics",
         "podcast": "Reuters World News",
-        "durationMin": 14
+        "durationMin": 13
+      },
+      {
+        "episode": "Andy Richter (2026)",
+        "podcast": "Conan O’Brien Needs A Friend",
+        "durationMin": 63
+      },
+      {
+        "episode": "One Person Found This Helpful",
+        "podcast": "Comedy of the Week",
+        "durationMin": 29
+      },
+      {
+        "episode": "\"Justin Timberlake\"",
+        "podcast": "SmartLess",
+        "durationMin": 58
       }
     ]
   },
   "podcasts": [
-    {
-      "id": 899,
-      "title": "Daniel and Jorge Explain the Universe",
-      "presenters": [
-        "iHeartPodcasts"
-      ],
-      "cover": "/images/podcasts/pa-899.jpg",
-      "artworkUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/56cec8f5-8977-4ae9-99c6-b1ed00fe8598/f9937580-972b-4006-b6ca-b1ed00feb864/image.jpg?t=1726500479&size=Large",
-      "feedUrl": "https://omny.fm/shows/daniel-and-jorge-explain-the-universe/playlists/podcast.rss",
-      "homepage": "https://www.iheart.com/podcast/105-daniel-and-jorge-explain-t-29862087/",
-      "category": "Science",
-      "availableEpisodes": 642,
-      "status": "current",
-      "lastPlayed": "2026-12-08",
-      "firstPlayed": "2024-12-23",
-      "stats": {
-        "episodesPlayed": 131,
-        "hoursListened": 113.8,
-        "since": "2024-12-23"
-      },
-      "lastWeek": {
-        "episodes": 2,
-        "hours": 1.2
-      },
-      "recent": [
-        {
-          "name": "Can stars eat other stars?",
-          "season": -1,
-          "episode": -1,
-          "released": "2020-06-04",
-          "played": "2026-12-08",
-          "durationMin": 53
-        },
-        {
-          "name": "Why are neutrinos so light?",
-          "season": -1,
-          "episode": -1,
-          "released": "2020-06-02",
-          "played": "2026-12-01",
-          "durationMin": 55
-        }
-      ],
-      "rating": 10,
-      "opinion": "Daniel and Jorge cover the biggest ideas in physics — time, the origin of the universe, the search for dark matter — and how scientists think. I've listened consistently for over a year; the humour and explanations are great.",
-      "statusOverride": null,
-      "categoryOverride": "Science"
-    },
     {
       "id": 7260,
       "title": "Machine Gods",
@@ -178,20 +131,44 @@
       "feedUrl": "https://feeds.npr.org/g-s1-143588/podcast.xml",
       "homepage": "https://www.npr.org/podcasts/g-s1-143588/machine-gods",
       "category": "Technology",
-      "availableEpisodes": 15,
+      "availableEpisodes": 17,
       "status": "current",
-      "lastPlayed": "2026-12-08",
+      "lastPlayed": "2026-12-14",
       "firstPlayed": "2026-10-29",
       "stats": {
-        "episodesPlayed": 13,
-        "hoursListened": 11.5,
+        "episodesPlayed": 16,
+        "hoursListened": 14.3,
         "since": "2026-10-29"
       },
       "lastWeek": {
-        "episodes": 2,
-        "hours": 2
+        "episodes": 4,
+        "hours": 3.9
       },
       "recent": [
+        {
+          "name": "Which Chatbot Is the Best Secret Santa? + Updates on Jensen, Math and Meta",
+          "season": -1,
+          "episode": -1,
+          "released": "2026-12-11",
+          "played": "2026-12-14",
+          "durationMin": 64
+        },
+        {
+          "name": "The AI Encryption Scare + Tales of AI Workplace Drama With Ethan Mollick",
+          "season": -1,
+          "episode": -1,
+          "released": "2026-12-09",
+          "played": "2026-12-11",
+          "durationMin": 74
+        },
+        {
+          "name": "The 5 Stages of AI Grief",
+          "season": -1,
+          "episode": -1,
+          "released": "2026-12-04",
+          "played": "2026-12-09",
+          "durationMin": 45
+        },
         {
           "name": "Superintelligence by 2028? + AWS’s CEO on the Data Center Backlash + Dots vs. Duet",
           "season": -1,
@@ -199,14 +176,6 @@
           "released": "2026-12-02",
           "played": "2026-12-08",
           "durationMin": 66
-        },
-        {
-          "name": "Jensen Huang Is Back + AI Solves the Riemann Hypothesis",
-          "season": -1,
-          "episode": -1,
-          "released": "2026-11-25",
-          "played": "2026-12-01",
-          "durationMin": 53
         }
       ],
       "rating": null,
@@ -221,17 +190,17 @@
         "Reuters"
       ],
       "cover": "/images/podcasts/pa-7126.jpg",
-      "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/e3c7d1b2-8c45-11ed-80a2-172771c99810/image/83ac533ea52b6279d96d26ecc1b9cea4.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/e3c7d1b2-8c45-11ed-80a2-172771c99810/image/83ac533ea52b6279d96d26ecc1b9cea4.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "feedUrl": "https://feeds.megaphone.fm/reutersworldnews",
       "homepage": "https://www.reuters.com/podcasts/",
       "category": "News/Daily News/Business News",
-      "availableEpisodes": 1254,
+      "availableEpisodes": 1261,
       "status": "current",
-      "lastPlayed": "2026-12-07",
+      "lastPlayed": "2026-12-14",
       "firstPlayed": "2026-09-09",
       "stats": {
-        "episodesPlayed": 102,
-        "hoursListened": 18.7,
+        "episodesPlayed": 111,
+        "hoursListened": 20.4,
         "since": "2026-09-09"
       },
       "lastWeek": {
@@ -240,52 +209,52 @@
       },
       "recent": [
         {
-          "name": "Supreme Court, Epstein bill, Buffett remembered (Updated)",
+          "name": "Israel's new era, Anthropic's warning and last call for cannabis drinks",
           "season": -1,
           "episode": -1,
-          "released": "2026-12-02",
-          "played": "2026-12-07",
+          "released": "2026-12-11",
+          "played": "2026-12-14",
           "durationMin": 11
         },
         {
-          "name": "Fort Hood execution delay, Kim Jong Un in China and Huang faces Congress",
+          "name": "Huang's $1 salary, Trump v ABA, Riyadh under fire and the \"revenge dress\"",
           "season": -1,
           "episode": -1,
-          "released": "2026-12-01",
-          "played": "2026-12-04",
+          "released": "2026-12-10",
+          "played": "2026-12-12",
           "durationMin": 12
         },
         {
-          "name": "Spain swings right, Democrats' Senate leadership and AI hack surge",
+          "name": "AOC's decision, Nvidia and Megaspeed, AfD's rise and Australia's social media ban",
           "season": -1,
           "episode": -1,
-          "released": "2026-11-30",
-          "played": "2026-12-03",
-          "durationMin": 10
-        },
-        {
-          "name": "Netanyahu's power play, Spain election and Japan's data center backlash",
-          "season": -1,
-          "episode": -1,
-          "released": "2026-11-29",
-          "played": "2026-12-03",
-          "durationMin": 12
-        },
-        {
-          "name": "AI-savvy shoppers, migrant deaths cloud Spain's vote and Alaska beer row hits Supreme Court",
-          "season": -1,
-          "episode": -1,
-          "released": "2026-11-28",
-          "played": "2026-12-03",
-          "durationMin": 12
-        },
-        {
-          "name": "Air Force cloud breach, Black Friday's mall comeback and SpaceX giveaway (Updated)",
-          "season": -1,
-          "episode": -1,
-          "released": "2026-11-27",
-          "played": "2026-12-03",
+          "released": "2026-12-09",
+          "played": "2026-12-11",
           "durationMin": 11
+        },
+        {
+          "name": "Germany AfD win, Pakistan retaliation and Ukraine aid (Updated)",
+          "season": -1,
+          "episode": -1,
+          "released": "2026-12-08",
+          "played": "2026-12-11",
+          "durationMin": 12
+        },
+        {
+          "name": "Tesla and SpaceX, Eisenkot government, Golden Globe nominations (Updated)",
+          "season": -1,
+          "episode": -1,
+          "released": "2026-12-07",
+          "played": "2026-12-10",
+          "durationMin": 11
+        },
+        {
+          "name": "Witnessing the Fort Hood execution, Schumer and Oman's smugglers coves",
+          "season": -1,
+          "episode": -1,
+          "released": "2026-12-06",
+          "played": "2026-12-09",
+          "durationMin": 9
         }
       ],
       "rating": null,
@@ -300,46 +269,54 @@
         "Scientific American"
       ],
       "cover": "/images/podcasts/pa-803.jpg",
-      "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/9e578524-a403-11ee-a6cf-cbcdcc0e11fb/image/ec5ff1c72de2a19d67bc6425661674b1.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/9e578524-a403-11ee-a6cf-cbcdcc0e11fb/image/ec5ff1c72de2a19d67bc6425661674b1.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "feedUrl": "https://www.scientificamerican.com/sciam/xml/iTunes.cfm?id=science-quickly",
       "homepage": "https://www.sciencequickly.com",
       "category": "Science",
-      "availableEpisodes": 2010,
+      "availableEpisodes": 2013,
       "status": "current",
-      "lastPlayed": "2026-12-07",
+      "lastPlayed": "2026-12-12",
       "firstPlayed": "2024-12-24",
       "stats": {
-        "episodesPlayed": 285,
-        "hoursListened": 74.3,
+        "episodesPlayed": 289,
+        "hoursListened": 75.7,
         "since": "2024-12-24"
       },
       "lastWeek": {
-        "episodes": 3,
-        "hours": 1.1
+        "episodes": 4,
+        "hours": 1.4
       },
       "recent": [
         {
-          "name": "Meet the physicist shaping Hollywood’s sci-fi stories",
+          "name": "In Fabrications, short stories imagine AI’s good, bad and ugly futures",
           "season": -1,
           "episode": -1,
-          "released": "2026-12-02",
-          "played": "2026-12-07",
-          "durationMin": 28
+          "released": "2026-12-11",
+          "played": "2026-12-12",
+          "durationMin": 24
         },
         {
-          "name": "ENCORE: Do you actually need more protein? What the science says",
+          "name": "Would you eat roadkill?",
           "season": -1,
           "episode": -1,
-          "released": "2026-11-27",
-          "played": "2026-12-02",
-          "durationMin": 17
+          "released": "2026-12-09",
+          "played": "2026-12-11",
+          "durationMin": 20
         },
         {
-          "name": "Who was Stephen Hawking, really?",
+          "name": "Floods, flu and lonely cougars",
           "season": -1,
           "episode": -1,
-          "released": "2026-11-25",
-          "played": "2026-12-01",
+          "released": "2026-12-07",
+          "played": "2026-12-10",
+          "durationMin": 15
+        },
+        {
+          "name": "You will die. Your online presence won’t",
+          "season": -1,
+          "episode": -1,
+          "released": "2026-12-04",
+          "played": "2026-12-08",
           "durationMin": 23
         }
       ],
@@ -347,6 +324,426 @@
       "opinion": "Short snippets on the latest science news from Scientific American.",
       "statusOverride": null,
       "categoryOverride": "Science"
+    },
+    {
+      "id": 343,
+      "title": "StarTalk with Neil deGrasse Tyson",
+      "presenters": [
+        "Neil deGrasse Tyson"
+      ],
+      "cover": "/images/podcasts/pa-343.jpg",
+      "artworkUrl": "https://image.simplecastcdn.com/images/5b7d8c77-15ba-4eff-a999-2e725db21db5/2b201827-3634-43a1-aa2d-394a4304280f/3000x3000/ii-lpimppkh1.jpg?aid=rss_feed",
+      "feedUrl": "https://feeds.simplecast.com/4T39_jAj",
+      "homepage": "siriusxm.com",
+      "category": "Science",
+      "availableEpisodes": 1152,
+      "status": "current",
+      "lastPlayed": "2026-12-12",
+      "firstPlayed": "2025-01-04",
+      "stats": {
+        "episodesPlayed": 266,
+        "hoursListened": 241.9,
+        "since": "2025-01-04"
+      },
+      "lastWeek": {
+        "episodes": 4,
+        "hours": 3.6
+      },
+      "recent": [
+        {
+          "name": "Supernatural Science with Charles Liu",
+          "season": 17,
+          "episode": 74,
+          "released": "2026-12-11",
+          "played": "2026-12-12",
+          "durationMin": 51
+        },
+        {
+          "name": "StarTalk Live! Sociology and the Human Condition",
+          "season": 6,
+          "episode": 31,
+          "released": "2015-08-16",
+          "played": "2026-12-11",
+          "durationMin": 50
+        },
+        {
+          "name": "The Search for Cosmic Dawn with Jessica Dempsey",
+          "season": 17,
+          "episode": 73,
+          "released": "2026-12-08",
+          "played": "2026-12-11",
+          "durationMin": 61
+        },
+        {
+          "name": "The Digital Revolution with Arianna Huffington",
+          "season": 6,
+          "episode": 30,
+          "released": "2015-08-09",
+          "played": "2026-12-08",
+          "durationMin": 53
+        }
+      ],
+      "rating": 8,
+      "opinion": "An excellent podcast from Neil deGrasse Tyson, ranging from the origin of life to dark matter, plus pop culture and science's impact on society. A bit commercial-radio in that it never digs as deep as I'd like, but it's funny and introduces many luminaries in the field.",
+      "statusOverride": null,
+      "categoryOverride": "Science"
+    },
+    {
+      "id": 288,
+      "title": "Conan O’Brien Needs A Friend",
+      "presenters": [
+        "Team Coco",
+        "Earwolf"
+      ],
+      "cover": "/images/podcasts/pa-288.jpg",
+      "artworkUrl": "https://image.simplecastcdn.com/images/8436e3c1-2479-4466-ac48-fa58259960bb/371e5714-91ee-4e31-9ef3-cdd31ebfb9f5/3000x3000/conanobrienneedsafriend-keyart-sxm-3000x3000.jpg?aid=rss_feed",
+      "feedUrl": "https://feeds.simplecast.com/dHoohVNH",
+      "homepage": "https://www.siriusxm.com",
+      "category": "Comedy",
+      "availableEpisodes": 758,
+      "status": "current",
+      "lastPlayed": "2026-12-11",
+      "firstPlayed": "2024-12-23",
+      "stats": {
+        "episodesPlayed": 219,
+        "hoursListened": 182.8,
+        "since": "2024-12-23"
+      },
+      "lastWeek": {
+        "episodes": 3,
+        "hours": 2.5
+      },
+      "recent": [
+        {
+          "name": "A Very Merry White Elephant with Conan and the Chill Chums",
+          "season": -1,
+          "episode": 10324,
+          "released": "2026-12-10",
+          "played": "2026-12-11",
+          "durationMin": 43
+        },
+        {
+          "name": "Timothy Olyphant Live from the SiriusXM Garage",
+          "season": -1,
+          "episode": 430,
+          "released": "2026-12-07",
+          "played": "2026-12-09",
+          "durationMin": 66
+        },
+        {
+          "name": "Breaking Down the James Bond News with the Chill Chums",
+          "season": -1,
+          "episode": 10323,
+          "released": "2026-12-03",
+          "played": "2026-12-08",
+          "durationMin": 38
+        }
+      ],
+      "rating": 10,
+      "opinion": "Wacky but brilliant, and laugh-out-loud funny — even the ads. Conan's humour is both self-deprecating and insightful.",
+      "statusOverride": null,
+      "categoryOverride": "Comedy"
+    },
+    {
+      "id": 123,
+      "title": "The Rest Is History",
+      "presenters": [
+        "Goalhanger"
+      ],
+      "cover": "/images/podcasts/pa-123.jpg",
+      "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/00c0a118-2426-11ee-b258-73d331d0123b/image/fc1621e5c07895ac8ebabab7c8e2e40d.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "feedUrl": "https://feeds.megaphone.fm/GLT4787413333",
+      "homepage": "http://therestishistory.com",
+      "category": "History",
+      "availableEpisodes": 770,
+      "status": "current",
+      "lastPlayed": "2026-12-11",
+      "firstPlayed": "2024-12-24",
+      "stats": {
+        "episodesPlayed": 121,
+        "hoursListened": 108.6,
+        "since": "2024-12-24"
+      },
+      "lastWeek": {
+        "episodes": 2,
+        "hours": 0.9
+      },
+      "recent": [
+        {
+          "name": "12 Days: Good King Wenceslas and the first Gilbert & Sullivan",
+          "season": -1,
+          "episode": -1,
+          "released": "2021-12-26",
+          "played": "2026-12-11",
+          "durationMin": 19
+        },
+        {
+          "name": "12 Days: Coronation of Charlemagne and the collapse of the Soviet Union",
+          "season": -1,
+          "episode": -1,
+          "released": "2021-12-25",
+          "played": "2026-12-08",
+          "durationMin": 35
+        }
+      ],
+      "rating": 10,
+      "opinion": "In-depth discussions on a wide variety of historical events, places, people, nations and empires.",
+      "statusOverride": null,
+      "categoryOverride": null
+    },
+    {
+      "id": 899,
+      "title": "Daniel and Jorge Explain the Universe",
+      "presenters": [
+        "iHeartPodcasts"
+      ],
+      "cover": "/images/podcasts/pa-899.jpg",
+      "artworkUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/56cec8f5-8977-4ae9-99c6-b1ed00fe8598/f9937580-972b-4006-b6ca-b1ed00feb864/image.jpg?t=1726500479&size=Large",
+      "feedUrl": "https://omny.fm/shows/daniel-and-jorge-explain-the-universe/playlists/podcast.rss",
+      "homepage": "https://www.iheart.com/podcast/105-daniel-and-jorge-explain-t-29862087/",
+      "category": "Science",
+      "availableEpisodes": 642,
+      "status": "current",
+      "lastPlayed": "2026-12-11",
+      "firstPlayed": "2024-12-23",
+      "stats": {
+        "episodesPlayed": 132,
+        "hoursListened": 115.4,
+        "since": "2024-12-23"
+      },
+      "lastWeek": {
+        "episodes": 2,
+        "hours": 1.9
+      },
+      "recent": [
+        {
+          "name": "How do you navigate in deep space?",
+          "season": -1,
+          "episode": -1,
+          "released": "2020-06-09",
+          "played": "2026-12-11",
+          "durationMin": 60
+        },
+        {
+          "name": "Can stars eat other stars?",
+          "season": -1,
+          "episode": -1,
+          "released": "2020-06-04",
+          "played": "2026-12-08",
+          "durationMin": 53
+        }
+      ],
+      "rating": 10,
+      "opinion": "Daniel and Jorge cover the biggest ideas in physics — time, the origin of the universe, the search for dark matter — and how scientists think. I've listened consistently for over a year; the humour and explanations are great.",
+      "statusOverride": null,
+      "categoryOverride": "Science"
+    },
+    {
+      "id": 806,
+      "title": "Sean Carroll's Mindscape: Science, Society, Philosophy, Culture, Arts, and Ideas",
+      "presenters": [
+        "Sean Carroll"
+      ],
+      "cover": "/images/podcasts/pa-806.jpg",
+      "artworkUrl": "https://static.libsyn.com/p/assets/b/0/6/d/b06d098337897af116c3140a3186d450/21d641ef836c48dff270cbede4360d187bdd6c56cb126be7d6f51078db34d4675527fa72e13c86bb573ec42c5d4fc493e18e7d95fec734ec77168fc379baefcf.jpeg",
+      "feedUrl": "https://feeds.libsyn.com/604590/rss",
+      "homepage": "https://www.preposterousuniverse.com/podcast/",
+      "category": "Science, Science/Physics",
+      "availableEpisodes": 457,
+      "status": "current",
+      "lastPlayed": "2026-12-10",
+      "firstPlayed": "2025-07-23",
+      "stats": {
+        "episodesPlayed": 71,
+        "hoursListened": 142.6,
+        "since": "2025-07-23"
+      },
+      "lastWeek": {
+        "episodes": 1,
+        "hours": 3.8
+      },
+      "recent": [
+        {
+          "name": "Ask Me Anything | December 2026",
+          "season": -1,
+          "episode": -1,
+          "released": "2026-12-07",
+          "played": "2026-12-10",
+          "durationMin": 229
+        }
+      ],
+      "rating": null,
+      "opinion": "",
+      "statusOverride": null,
+      "categoryOverride": null
+    },
+    {
+      "id": 297,
+      "title": "SmartLess",
+      "presenters": [
+        "Jason Bateman",
+        "Sean Hayes",
+        "Will Arnett"
+      ],
+      "cover": "/images/podcasts/pa-297.jpg",
+      "artworkUrl": "https://image.simplecastcdn.com/images/8436e3c1-2479-4466-ac48-fa58259960bb/0156216b-cc03-4f2c-9fcc-03fd38a2f4e0/3000x3000/sxm-cover-smartless-r2025-3000x3000-final.jpg?aid=rss_feed",
+      "feedUrl": "https://feeds.simplecast.com/hNaFxXpO",
+      "homepage": "https://www.smartless.com/",
+      "category": "Comedy",
+      "availableEpisodes": 395,
+      "status": "current",
+      "lastPlayed": "2026-12-10",
+      "firstPlayed": "2025-01-17",
+      "stats": {
+        "episodesPlayed": 56,
+        "hoursListened": 64.2,
+        "since": "2025-01-17"
+      },
+      "lastWeek": {
+        "episodes": 2,
+        "hours": 2
+      },
+      "recent": [
+        {
+          "name": "\"Quentin Tarantino\"",
+          "season": -1,
+          "episode": 335,
+          "released": "2026-12-07",
+          "played": "2026-12-10",
+          "durationMin": 76
+        },
+        {
+          "name": "\"Pedro Pascal – LIVE at The Hollywood Bowl\"",
+          "season": -1,
+          "episode": -1,
+          "released": "2026-12-03",
+          "played": "2026-12-08",
+          "durationMin": 45
+        }
+      ],
+      "rating": 10,
+      "opinion": "Three hosts spring a surprise guest on each other each week for an in-depth, funny conversation. Definitely worth it, though I'm picky about which episodes I pick.",
+      "statusOverride": null,
+      "categoryOverride": "Comedy"
+    },
+    {
+      "id": 799,
+      "title": "Comedy of the Week",
+      "presenters": [
+        "BBC Radio 4"
+      ],
+      "cover": "/images/podcasts/pa-799.jpg",
+      "artworkUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
+      "feedUrl": "https://podcasts.files.bbci.co.uk/p02pc9x6.rss",
+      "homepage": "http://www.bbc.co.uk/programmes/p02pc9x6",
+      "category": "Comedy",
+      "availableEpisodes": 113,
+      "status": "current",
+      "lastPlayed": "2026-12-09",
+      "firstPlayed": "2024-12-23",
+      "stats": {
+        "episodesPlayed": 107,
+        "hoursListened": 48.1,
+        "since": "2024-12-23"
+      },
+      "lastWeek": {
+        "episodes": 1,
+        "hours": 0.4
+      },
+      "recent": [
+        {
+          "name": "Not My Problem",
+          "season": -1,
+          "episode": -1,
+          "released": "2026-12-07",
+          "played": "2026-12-09",
+          "durationMin": 27
+        }
+      ],
+      "rating": 10,
+      "opinion": "Brilliant UK comedy: a weekly variety show of stand-up and sketch.",
+      "statusOverride": null,
+      "categoryOverride": "Comedy"
+    },
+    {
+      "id": 6209,
+      "title": "Probably Science",
+      "presenters": [
+        "Andy Wood",
+        "Matt Kirshen",
+        "Jesse Case"
+      ],
+      "cover": "/images/podcasts/pa-6209.jpg",
+      "artworkUrl": "https://static.libsyn.com/p/assets/e/d/1/4/ed14d1d63c8773b4/ProbablyScienceSallyArt.jpg",
+      "feedUrl": "https://probablyscience.libsyn.com/rss",
+      "homepage": "http://probablyscience.com",
+      "category": "Comedy",
+      "availableEpisodes": 638,
+      "status": "current",
+      "lastPlayed": "2026-12-09",
+      "firstPlayed": "2026-05-22",
+      "stats": {
+        "episodesPlayed": 23,
+        "hoursListened": 27.5,
+        "since": "2026-05-22"
+      },
+      "lastWeek": {
+        "episodes": 1,
+        "hours": 1.4
+      },
+      "recent": [
+        {
+          "name": "Episode 624 - Kiran Deol",
+          "season": -1,
+          "episode": -1,
+          "released": "2026-12-05",
+          "played": "2026-12-09",
+          "durationMin": 83
+        }
+      ],
+      "rating": 10,
+      "opinion": "Funny repartee around science news.",
+      "statusOverride": null,
+      "categoryOverride": null
+    },
+    {
+      "id": 307,
+      "title": "Friday Night Comedy from BBC Radio 4",
+      "presenters": [
+        "BBC Radio 4"
+      ],
+      "cover": "/images/podcasts/pa-307.jpg",
+      "artworkUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0n52k1w.jpg",
+      "feedUrl": "https://podcasts.files.bbci.co.uk/p02pc9pj.rss",
+      "homepage": "http://www.bbc.co.uk/programmes/p02pc9pj",
+      "category": "Comedy",
+      "availableEpisodes": 354,
+      "status": "current",
+      "lastPlayed": "2026-12-09",
+      "firstPlayed": "2025-01-04",
+      "stats": {
+        "episodesPlayed": 106,
+        "hoursListened": 56,
+        "since": "2025-01-04"
+      },
+      "lastWeek": {
+        "episodes": 1,
+        "hours": 0.5
+      },
+      "recent": [
+        {
+          "name": "The Naked Week 4. Brejoining the Brexit Brouhaha",
+          "season": -1,
+          "episode": -1,
+          "released": "2026-12-04",
+          "played": "2026-12-09",
+          "durationMin": 31
+        }
+      ],
+      "rating": 10,
+      "opinion": "Alternates between The Now Show, The News Quiz and Dead Ringers — top-notch comedy from a wide variety of British comedians.",
+      "statusOverride": null,
+      "categoryOverride": "Comedy"
     },
     {
       "id": 303,
@@ -369,8 +766,8 @@
         "since": "2025-07-22"
       },
       "lastWeek": {
-        "episodes": 1,
-        "hours": 3.8
+        "episodes": 0,
+        "hours": 0
       },
       "recent": [
         {
@@ -384,275 +781,6 @@
       ],
       "rating": 10,
       "opinion": "Excellent in-depth conversations.",
-      "statusOverride": null,
-      "categoryOverride": null
-    },
-    {
-      "id": 343,
-      "title": "StarTalk with Neil deGrasse Tyson",
-      "presenters": [
-        "Neil deGrasse Tyson"
-      ],
-      "cover": "/images/podcasts/pa-343.jpg",
-      "artworkUrl": "https://image.simplecastcdn.com/images/5b7d8c77-15ba-4eff-a999-2e725db21db5/2b201827-3634-43a1-aa2d-394a4304280f/3000x3000/ii-lpimppkh1.jpg?aid=rss_feed",
-      "feedUrl": "https://feeds.simplecast.com/4T39_jAj",
-      "homepage": "siriusxm.com",
-      "category": "Science",
-      "availableEpisodes": 1150,
-      "status": "current",
-      "lastPlayed": "2026-12-04",
-      "firstPlayed": "2025-01-04",
-      "stats": {
-        "episodesPlayed": 262,
-        "hoursListened": 238.3,
-        "since": "2025-01-04"
-      },
-      "lastWeek": {
-        "episodes": 4,
-        "hours": 4
-      },
-      "recent": [
-        {
-          "name": "Olbers’ Paradox, Molecules, & Spaghettification – TYTYK",
-          "season": 17,
-          "episode": 72,
-          "released": "2026-12-01",
-          "played": "2026-12-04",
-          "durationMin": 53
-        },
-        {
-          "name": "The Dawn of Synthetic Cells with Kate Adamala",
-          "season": 17,
-          "episode": 71,
-          "released": "2026-11-27",
-          "played": "2026-12-02",
-          "durationMin": 66
-        },
-        {
-          "name": "Cosmic Queries: Super Powers",
-          "season": 6,
-          "episode": 29,
-          "released": "2015-08-02",
-          "played": "2026-12-01",
-          "durationMin": 54
-        },
-        {
-          "name": "Neutrinos on Ice with Francis Halzen",
-          "season": 17,
-          "episode": 70,
-          "released": "2026-11-24",
-          "played": "2026-12-01",
-          "durationMin": 65
-        }
-      ],
-      "rating": 8,
-      "opinion": "An excellent podcast from Neil deGrasse Tyson, ranging from the origin of life to dark matter, plus pop culture and science's impact on society. A bit commercial-radio in that it never digs as deep as I'd like, but it's funny and introduces many luminaries in the field.",
-      "statusOverride": null,
-      "categoryOverride": "Science"
-    },
-    {
-      "id": 806,
-      "title": "Sean Carroll's Mindscape: Science, Society, Philosophy, Culture, Arts, and Ideas",
-      "presenters": [
-        "Sean Carroll"
-      ],
-      "cover": "/images/podcasts/pa-806.jpg",
-      "artworkUrl": "https://static.libsyn.com/p/assets/b/0/6/d/b06d098337897af116c3140a3186d450/21d641ef836c48dff270cbede4360d187bdd6c56cb126be7d6f51078db34d4675527fa72e13c86bb573ec42c5d4fc493e18e7d95fec734ec77168fc379baefcf.jpeg",
-      "feedUrl": "https://feeds.libsyn.com/604590/rss",
-      "homepage": "https://www.preposterousuniverse.com/podcast/",
-      "category": "Science, Science/Physics",
-      "availableEpisodes": 456,
-      "status": "current",
-      "lastPlayed": "2026-12-03",
-      "firstPlayed": "2025-07-23",
-      "stats": {
-        "episodesPlayed": 70,
-        "hoursListened": 138.7,
-        "since": "2025-07-23"
-      },
-      "lastWeek": {
-        "episodes": 1,
-        "hours": 1.4
-      },
-      "recent": [
-        {
-          "name": "376 | Sergiu Pasca on What We Can Learn from Artificial Brain Organoids",
-          "season": -1,
-          "episode": 376,
-          "released": "2026-11-30",
-          "played": "2026-12-03",
-          "durationMin": 81
-        }
-      ],
-      "rating": null,
-      "opinion": "",
-      "statusOverride": null,
-      "categoryOverride": null
-    },
-    {
-      "id": 799,
-      "title": "Comedy of the Week",
-      "presenters": [
-        "BBC Radio 4"
-      ],
-      "cover": "/images/podcasts/pa-799.jpg",
-      "artworkUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
-      "feedUrl": "https://podcasts.files.bbci.co.uk/p02pc9x6.rss",
-      "homepage": "http://www.bbc.co.uk/programmes/p02pc9x6",
-      "category": "Comedy",
-      "availableEpisodes": 112,
-      "status": "current",
-      "lastPlayed": "2026-12-03",
-      "firstPlayed": "2024-12-23",
-      "stats": {
-        "episodesPlayed": 106,
-        "hoursListened": 47.7,
-        "since": "2024-12-23"
-      },
-      "lastWeek": {
-        "episodes": 1,
-        "hours": 0.5
-      },
-      "recent": [
-        {
-          "name": "BBC New Comedy Awards Grand Final",
-          "season": -1,
-          "episode": -1,
-          "released": "2026-11-30",
-          "played": "2026-12-03",
-          "durationMin": 28
-        }
-      ],
-      "rating": 10,
-      "opinion": "Brilliant UK comedy: a weekly variety show of stand-up and sketch.",
-      "statusOverride": null,
-      "categoryOverride": "Comedy"
-    },
-    {
-      "id": 288,
-      "title": "Conan O’Brien Needs A Friend",
-      "presenters": [
-        "Team Coco",
-        "Earwolf"
-      ],
-      "cover": "/images/podcasts/pa-288.jpg",
-      "artworkUrl": "https://image.simplecastcdn.com/images/8436e3c1-2479-4466-ac48-fa58259960bb/371e5714-91ee-4e31-9ef3-cdd31ebfb9f5/3000x3000/conanobrienneedsafriend-keyart-sxm-3000x3000.jpg?aid=rss_feed",
-      "feedUrl": "https://feeds.simplecast.com/dHoohVNH",
-      "homepage": "https://www.siriusxm.com",
-      "category": "Comedy",
-      "availableEpisodes": 756,
-      "status": "current",
-      "lastPlayed": "2026-12-03",
-      "firstPlayed": "2024-12-23",
-      "stats": {
-        "episodesPlayed": 216,
-        "hoursListened": 180.4,
-        "since": "2024-12-23"
-      },
-      "lastWeek": {
-        "episodes": 2,
-        "hours": 1.8
-      },
-      "recent": [
-        {
-          "name": "Adam Driver (2026)",
-          "season": -1,
-          "episode": 429,
-          "released": "2026-11-30",
-          "played": "2026-12-03",
-          "durationMin": 76
-        },
-        {
-          "name": "Conan and the Quazys",
-          "season": -1,
-          "episode": 10322,
-          "released": "2026-11-26",
-          "played": "2026-12-02",
-          "durationMin": 31
-        }
-      ],
-      "rating": 10,
-      "opinion": "Wacky but brilliant, and laugh-out-loud funny — even the ads. Conan's humour is both self-deprecating and insightful.",
-      "statusOverride": null,
-      "categoryOverride": "Comedy"
-    },
-    {
-      "id": 307,
-      "title": "Friday Night Comedy from BBC Radio 4",
-      "presenters": [
-        "BBC Radio 4"
-      ],
-      "cover": "/images/podcasts/pa-307.jpg",
-      "artworkUrl": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0n52k1w.jpg",
-      "feedUrl": "https://podcasts.files.bbci.co.uk/p02pc9pj.rss",
-      "homepage": "http://www.bbc.co.uk/programmes/p02pc9pj",
-      "category": "Comedy",
-      "availableEpisodes": 353,
-      "status": "current",
-      "lastPlayed": "2026-12-03",
-      "firstPlayed": "2025-01-04",
-      "stats": {
-        "episodesPlayed": 105,
-        "hoursListened": 55.5,
-        "since": "2025-01-04"
-      },
-      "lastWeek": {
-        "episodes": 1,
-        "hours": 0.6
-      },
-      "recent": [
-        {
-          "name": "The Naked Week 3. Milburn's Mines and a Shenzhen Shindig",
-          "season": -1,
-          "episode": -1,
-          "released": "2026-11-27",
-          "played": "2026-12-03",
-          "durationMin": 33
-        }
-      ],
-      "rating": 10,
-      "opinion": "Alternates between The Now Show, The News Quiz and Dead Ringers — top-notch comedy from a wide variety of British comedians.",
-      "statusOverride": null,
-      "categoryOverride": "Comedy"
-    },
-    {
-      "id": 6209,
-      "title": "Probably Science",
-      "presenters": [
-        "Andy Wood",
-        "Matt Kirshen",
-        "Jesse Case"
-      ],
-      "cover": "/images/podcasts/pa-6209.jpg",
-      "artworkUrl": "https://static.libsyn.com/p/assets/e/d/1/4/ed14d1d63c8773b4/ProbablyScienceSallyArt.jpg",
-      "feedUrl": "https://probablyscience.libsyn.com/rss",
-      "homepage": "http://probablyscience.com",
-      "category": "Comedy",
-      "availableEpisodes": 637,
-      "status": "current",
-      "lastPlayed": "2026-12-02",
-      "firstPlayed": "2026-05-22",
-      "stats": {
-        "episodesPlayed": 22,
-        "hoursListened": 26.1,
-        "since": "2026-05-22"
-      },
-      "lastWeek": {
-        "episodes": 1,
-        "hours": 1.1
-      },
-      "recent": [
-        {
-          "name": "Episode 623 - Dara Kosberg",
-          "season": -1,
-          "episode": -1,
-          "released": "2026-11-26",
-          "played": "2026-12-02",
-          "durationMin": 68
-        }
-      ],
-      "rating": 10,
-      "opinion": "Funny repartee around science news.",
       "statusOverride": null,
       "categoryOverride": null
     },
@@ -677,8 +805,8 @@
         "since": "2025-01-03"
       },
       "lastWeek": {
-        "episodes": 1,
-        "hours": 0.8
+        "episodes": 0,
+        "hours": 0
       },
       "recent": [
         {
@@ -696,97 +824,17 @@
       "categoryOverride": "Science"
     },
     {
-      "id": 123,
-      "title": "The Rest Is History",
-      "presenters": [
-        "Goalhanger"
-      ],
-      "cover": "/images/podcasts/pa-123.jpg",
-      "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/00c0a118-2426-11ee-b258-73d331d0123b/image/fc1621e5c07895ac8ebabab7c8e2e40d.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "feedUrl": "https://feeds.megaphone.fm/GLT4787413333",
-      "homepage": "http://therestishistory.com",
-      "category": "History",
-      "availableEpisodes": 767,
-      "status": "current",
-      "lastPlayed": "2026-12-02",
-      "firstPlayed": "2024-12-24",
-      "stats": {
-        "episodesPlayed": 119,
-        "hoursListened": 107.7,
-        "since": "2024-12-24"
-      },
-      "lastWeek": {
-        "episodes": 1,
-        "hours": 1.1
-      },
-      "recent": [
-        {
-          "name": "133. Christmas churches",
-          "season": -1,
-          "episode": 133,
-          "released": "2021-12-23",
-          "played": "2026-12-02",
-          "durationMin": 65
-        }
-      ],
-      "rating": 10,
-      "opinion": "In-depth discussions on a wide variety of historical events, places, people, nations and empires.",
-      "statusOverride": null,
-      "categoryOverride": null
-    },
-    {
-      "id": 297,
-      "title": "SmartLess",
-      "presenters": [
-        "Jason Bateman",
-        "Sean Hayes",
-        "Will Arnett"
-      ],
-      "cover": "/images/podcasts/pa-297.jpg",
-      "artworkUrl": "https://image.simplecastcdn.com/images/8436e3c1-2479-4466-ac48-fa58259960bb/0156216b-cc03-4f2c-9fcc-03fd38a2f4e0/3000x3000/sxm-cover-smartless-r2025-3000x3000-final.jpg?aid=rss_feed",
-      "feedUrl": "https://feeds.simplecast.com/hNaFxXpO",
-      "homepage": "https://www.smartless.com/",
-      "category": "Comedy",
-      "availableEpisodes": 393,
-      "status": "current",
-      "lastPlayed": "2026-11-26",
-      "firstPlayed": "2025-01-17",
-      "stats": {
-        "episodesPlayed": 54,
-        "hoursListened": 62.1,
-        "since": "2025-01-17"
-      },
-      "lastWeek": {
-        "episodes": 0,
-        "hours": 0
-      },
-      "recent": [
-        {
-          "name": "\"Jason Sudeikis – LIVE at The Hollywood Bowl\"",
-          "season": -1,
-          "episode": -1,
-          "released": "2026-11-19",
-          "played": "2026-11-26",
-          "durationMin": 63
-        }
-      ],
-      "rating": 10,
-      "opinion": "Three hosts spring a surprise guest on each other each week for an in-depth, funny conversation. Definitely worth it, though I'm picky about which episodes I pick.",
-      "statusOverride": null,
-      "categoryOverride": "Comedy"
-    },
-    {
       "id": 292,
       "title": "The Joe Rogan Experience",
       "presenters": [
         "Joe Rogan"
       ],
       "cover": "/images/podcasts/pa-292.jpg",
-      "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/8e5bcebc-ca16-11ee-89f0-0fa0b9bdfc7c/image/8be4c98f6aff9e407c1257ce3c35beea.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/8e5bcebc-ca16-11ee-89f0-0fa0b9bdfc7c/image/8be4c98f6aff9e407c1257ce3c35beea.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "feedUrl": "https://feeds.megaphone.fm/GLT1412515089",
       "homepage": null,
       "category": "Comedy",
-      "availableEpisodes": 2794,
+      "availableEpisodes": 2798,
       "status": "current",
       "lastPlayed": "2026-11-19",
       "firstPlayed": "2025-01-07",
